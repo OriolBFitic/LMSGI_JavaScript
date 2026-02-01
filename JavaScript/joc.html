@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ca">
+    <head>
+        <meta charset="UTF-8">
+        <title>Endevina el Número</title>
+   <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="joc.css">
+    </head>
+    <body>
+        <header>
+            <div>
+                <h2>Número d'intents</h2>
+                <input type="number" min="1" max="20">
+                <button class="btn" >Guardar</button>
+            </div>
+            <button class="btn">Reinicia!</button>
+        </header>
+        <main class="zona-principal">
+            <section>
+                <h2>Endevina el número entre 1 i 100!</h2>
+                <article class="zona-joc">
+                    <div>
+                        <input class="guess" type="number" min="1" max="100">
+                        <button class="btn">Prova</button>
+                    </div>
+                    <div>
+                        <p>Intents restants: 0</p>
+                    </div>        
+                </article>
+                <p class="zona-missatge">Comencem la partida!!</p>
+               
+            </section>
+        </main>
+        <script src="joc.js"></script>
+    </body>
+</html>
